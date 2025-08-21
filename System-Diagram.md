@@ -1,7 +1,3 @@
 # Core UML
 
-![rv32i-Core](https://github.com/user-attachments/assets/afb2f50b-8cac-42ab-b4a0-3e979d7d885d)
-
-## ALU
-
-TODO
+<img width="1349" height="531" alt="image" src="https://github.com/user-attachments/assets/69d47474-d2fb-4569-89fa-c99360a6f5eb" />
